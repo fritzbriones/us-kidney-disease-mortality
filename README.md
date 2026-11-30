@@ -1,5 +1,7 @@
 # U.S. Kidney Disease Mortality by State (2024)
 
+> 📝 **[Read the one-page decision memo](DECISION_MEMO.md)**: the recommendation, expected impact, risks and next step for decision-makers.
+
 ![Kidney disease death rates by state, 2024](images/kidney_disease_map.png)
 
 ## Key findings (2024)
